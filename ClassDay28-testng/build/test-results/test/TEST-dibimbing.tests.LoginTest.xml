@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dibimbing.tests.LoginTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-08-26T07:09:07.200Z" hostname="DESKTOP-G6PGDHQ" time="0.81">
+  <properties/>
+  <testcase name="testLogin" classname="dibimbing.tests.LoginTest" time="0.81"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
